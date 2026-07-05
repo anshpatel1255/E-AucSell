@@ -1,0 +1,15 @@
+{
+  "name": "e-aucsell-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Realtime auction marketplace with React, Express, JWT auth, and role dashboards.",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run start --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
