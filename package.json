@@ -5,7 +5,7 @@
   "description": "Realtime auction marketplace with React, Express, JWT auth, and role dashboards.",
   "scripts": {
     "install:all": "npm install && npm install --prefix client && npm install --prefix server",
-    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\" \"python server/pythoncode.py\"",
     "start": "npm run start --prefix server",
     "build": "npm run build --prefix client"
   },
